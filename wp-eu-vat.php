@@ -2,6 +2,7 @@
 
 /**
  * Plugin Name: WordPress EU VAT
+ * Tested up to: 7.1.4
  * Plugin URI: https://github.com/Open-WP-Club/WP-eu-vat
  * Description: Collect VAT numbers at checkout and remove the VAT charge for eligible EU businesses.
  * Version: 1.0.0
@@ -15,7 +16,7 @@
  * Requires at least: 6.4
  * Requires PHP: 7.4
  * WC requires at least: 8.0
- * WC tested up to: 9.4
+ * WC tested up to: 11.2.2
  */
 
 if (!defined('ABSPATH')) {
