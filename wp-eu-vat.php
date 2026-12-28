@@ -13,8 +13,8 @@
  * Text Domain: wp-eu-vat
  * Domain Path: /languages
  * Requires Plugins: woocommerce
- * Requires at least: 6.4
- * Requires PHP: 7.4
+ * Requires at least: 6.8
+ * Requires PHP: 8.2
  * WC requires at least: 8.0
  * WC tested up to: 11.2.2
  */

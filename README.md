@@ -16,9 +16,9 @@ WordPress EU VAT is a plugin that helps online store owners comply with EU VAT r
 
 ## Requirements
 
-- WordPress 6.4 or higher
+- WordPress 6.8 or higher
 - WooCommerce 8.0 or higher (tested up to 9.4)
-- PHP 7.4 or higher
+- PHP 8.2 or higher
 - PHP SOAP extension (for VIES validation)
 
 ## Installation
