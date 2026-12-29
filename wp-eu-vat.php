@@ -314,6 +314,14 @@ class EU_VAT_Number_WooCommerce
           'desc_tip' => true,
         ),
         array(
+          'title'    => __( 'Uninstall', 'wp-eu-vat' ),
+          'desc'     => __( 'Keep data when the plugin is deleted', 'wp-eu-vat' ),
+          'desc_tip' => __( 'When unticked, deleting the plugin from the Plugins screen also removes its settings and data.', 'wp-eu-vat' ),
+          'id'       => 'eu_vat_keep_data',
+          'type'     => 'checkbox',
+          'default'  => 'no',
+        ),
+        array(
           'type' => 'sectionend',
           'id' => 'eu_vat_validation_options'
         )
