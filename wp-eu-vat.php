@@ -5,7 +5,7 @@
  * Tested up to: 7.1.4
  * Plugin URI: https://github.com/Open-WP-Club/WP-eu-vat
  * Description: Collect VAT numbers at checkout and remove the VAT charge for eligible EU businesses.
- * Version: 1.1.0
+ * Version: 1.2.0
  * Author: Open WP Club
  * Author URI: https://openwpclub.com
  * License: GPL-2.0 License
