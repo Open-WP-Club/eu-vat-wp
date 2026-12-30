@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<ruleset name="wp-eu-vat">
+	<description>Coding standard for wp-eu-vat: the shared Open WP Club rules.</description>
+
+	<file>wp-eu-vat.php</file>
+	<file>uninstall.php</file>
+
+	<rule ref="OpenWPClub"/>
+
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="wp-eu-vat"/>
+			</property>
+		</properties>
+	</rule>
+
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="wp_eu_vat"/>
+			</property>
+		</properties>
+	</rule>
+</ruleset>
