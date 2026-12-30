@@ -1,0 +1,19 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Function wc_add_notice not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: wp-eu-vat.php
+
+		-
+			message: '#^Function wc_get_order not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: wp-eu-vat.php
+
+		-
+			message: '#^Function woocommerce_form_field not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: wp-eu-vat.php

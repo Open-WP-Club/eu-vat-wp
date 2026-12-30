@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpcs-baseline version="3.13.6">
+<violation file="uninstall.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="c106faa6b8e9118889cd52b6e615d1f0570c32d5"/>
+<violation file="uninstall.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound" signature="80e70eb5e7ebbc8db8e53daa98577abd97c80183"/>
+<violation file="wp-eu-vat.php" sniff="Generic.CodeAnalysis.UnusedFunctionParameter.FoundAfterLastUsed" signature="5f1565f67a9fe57b3ac974dc4864f84a9c361747"/>
+<violation file="wp-eu-vat.php" sniff="WordPress.Files.FileName.InvalidClassFileName" signature="9166a7b7093b6ef318e436c6b16866e360ab4381"/>
+<violation file="wp-eu-vat.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedClassFound" signature="9f393336b9eee97ae05ea6e1f224cbf5dd8fc7e3"/>
+<violation file="wp-eu-vat.php" sniff="WordPress.PHP.YodaConditions.NotYoda" signature="168be13d1740034c94edf52612b461d8e4b7eb60"/>
+<violation file="wp-eu-vat.php" sniff="WordPress.PHP.YodaConditions.NotYoda" signature="194c531cccbf384ae0df7a527849f766e11bad40"/>
+<violation file="wp-eu-vat.php" sniff="WordPress.PHP.YodaConditions.NotYoda" signature="2d7df3a502b26a4a5ebdd0d2a148bdfe3a01fb97"/>
+<violation file="wp-eu-vat.php" sniff="WordPress.PHP.YodaConditions.NotYoda" signature="3a89133122ea8c3e2f6cead166f97c1b8952dc7c"/>
+<violation file="wp-eu-vat.php" sniff="WordPress.PHP.YodaConditions.NotYoda" signature="430e1496fa28e0cdd454be559d923d8771a7f8ac"/>
+<violation file="wp-eu-vat.php" sniff="WordPress.PHP.YodaConditions.NotYoda" signature="59c944f95e0b90486c8434091c0633938af68e9a"/>
+<violation file="wp-eu-vat.php" sniff="WordPress.PHP.YodaConditions.NotYoda" signature="62a8809a7b330c80920962e7ac9cd2309f1d269c"/>
+<violation file="wp-eu-vat.php" sniff="WordPress.PHP.YodaConditions.NotYoda" signature="7714a44e715e296f2da5712eace4b53c10d6e06e"/>
+<violation file="wp-eu-vat.php" sniff="WordPress.PHP.YodaConditions.NotYoda" signature="cde8cd0147a786e448117cdac81d85f4964b0983"/>
+<violation file="wp-eu-vat.php" sniff="WordPress.PHP.YodaConditions.NotYoda" signature="f371a01ee53713ab1d86d81625eb82614837b113"/>
+<violation file="wp-eu-vat.php" sniff="WordPress.WP.Capabilities.Unknown" signature="e4ee90631416f199baa5d2093d6db135afcb4cef"/>
+</phpcs-baseline>
+
