@@ -23,6 +23,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
 }
 
+define( 'WP_EU_VAT_VERSION', '1.2.0' );
+
 // Declare HPOS compatibility
 add_action(
 	'before_woocommerce_init',
